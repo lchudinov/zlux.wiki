@@ -43,7 +43,7 @@ export class AppModule {
 }
 ```
 * Inject `TranslationService` in the component where you need it(see https://robisim74.github.io/angular-l10n/quick-start/ for more details)
-`app.module.ts`
+`some.component.ts`
 
 ```ts
 constructor(private translation: TranslationService)
@@ -52,7 +52,7 @@ constructor(private translation: TranslationService)
 ```ts
 this.message = this.translation.translate('MyMessage');
 ```
-* Add message.LANG.json(or message.LANG-COUNTRY.json) files under `src/assets/i18n folder`. Note that message.en.json is used when a trasnlation files for a given language is not found. 
+* Add message.LANG.json(or message.LANG-COUNTRY.json) files under `src/assets/i18n`. Note that message.en.json is used when a trasnlation files for a given language is not found. 
 `message.fr.json`
 
 ```json
