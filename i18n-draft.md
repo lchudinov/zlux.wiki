@@ -43,6 +43,7 @@ export class AppModule {
 }
 ```
 * Inject `TranslationService` in the component where you need it(see https://robisim74.github.io/angular-l10n/quick-start/ for more details)
+
 `some.component.ts`
 
 ```ts
