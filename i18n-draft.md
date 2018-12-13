@@ -62,14 +62,25 @@ this.message = this.translation.translate('MyMessage');
 ```
 
 ## i18n for plugin definitions
-* Put pluginDefinition.LANG.json(or pluginDefinition.LANG-COUNTRY.json) files under `src/assets/i18n folder`. Keys must be the same as in your pluginDefinition.json Example:
+* Put pluginDefinition.LANG.json(or pluginDefinition.LANG-COUNTRY.json) files under `src/assets/i18n` folder. Keys must be the same as in your pluginDefinition.json. Example:
 `pluginDefinition.json`
 
 ```json
 {
-"pluginShortNameKey": "ZOS Subsystems",
-...
-"descriptionKey": "ZOSSubystemsDescription",
+  "identifier": "org.zowe.zossystem.subsystems",
+  "apiVersion": "1.0.0",
+  "pluginVersion": "0.9.4",
+  "pluginType": "application",
+  "webContent": {
+    "framework": "angular2",
+    "launchDefinition": {
+      "pluginShortNameKey": "ZOS Subsystems",
+      "pluginShortNameDefault": "ZOS Subsystems",
+      "imageSrc": "assets/subsystems.png"
+    },
+    "descriptionKey": "ZOSSubystemsDescription",
+    "descriptionDefault": "ZOS Subsystems Plugin",
+  }
 }
 ```
 `pluginDefinition.fr.json`
